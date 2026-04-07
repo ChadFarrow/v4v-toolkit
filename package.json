@@ -1,0 +1,32 @@
+{
+  "name": "v4v-toolkit",
+  "version": "0.1.0",
+  "description": "Shared utilities for V4V, Lightning, Nostr, and RSS/Podcasting 2.0 apps",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "import": "./dist/index.js", "types": "./dist/index.d.ts" },
+    "./lightning": { "import": "./dist/lightning/index.js", "types": "./dist/lightning/index.d.ts" },
+    "./nostr": { "import": "./dist/nostr/index.js", "types": "./dist/nostr/index.d.ts" },
+    "./v4v": { "import": "./dist/v4v/index.js", "types": "./dist/v4v/index.d.ts" },
+    "./rss": { "import": "./dist/rss/index.js", "types": "./dist/rss/index.d.ts" },
+    "./ui": { "import": "./dist/ui/index.js", "types": "./dist/ui/index.d.ts" }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": { "optional": true }
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/react": "^18.3.0"
+  },
+  "files": ["dist"],
+  "keywords": ["v4v", "lightning", "nostr", "podcasting2", "bitcoin"]
+}
